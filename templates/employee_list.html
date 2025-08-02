@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block extra_css %}
+
+
+<link rel="stylesheet" href="{% static 'css/employee_list.css' %}">
+{% endblock %}
+
+
+{% block content %}
+<table class="table">
+    <thead class="thead-dark">
+    <tr>
+        <th scope="col">id</th>
+        <th scope="col">Emp Name</th>
+        <th scope="col">date_join</th>
+        <th scope="col">Email</th>
+        <th scope="col">Role</th>
+    </tr>
+    </thead>
+{% for employee in employees %}
+<tr>
+    <th scope="row">{{ employee.id }}</th>
+    <td>{{ employee.date_joined }}</td>
+    <td>{{ employee.username }}</td>
+    <td>{{ employee.email }}</td>
+    <td>{{ employee.role }}</td>
+</tr>
+{% endfor %}
+
+<tbody>
+
+</tbody>
+</table>
+{% endblock %}

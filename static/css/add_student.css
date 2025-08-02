@@ -1,0 +1,82 @@
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #F0FFF0;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Form container */
+form {
+    background: #E6E6FA;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Label styling */
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    color: #333;
+}
+
+/* Text input, email, number, select box styling */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: #FFB6C1;
+}
+
+/* Radio and checkbox spacing */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Radio/checkbox label spacing */
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    margin-right: 20px;
+    background:red;
+}
+
+/* Submit button */
+button[type="submit"] {
+    background-color: #0288d1;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #01579b;
+}
+
+/* Message list */
+ul {
+    margin-top: -10px;
+    margin-bottom: 15px;
+    padding-left: 0;
+}
+
+ul li {
+    color: red;
+    font-weight: bold;
+    list-style: none;
+}

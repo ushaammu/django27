@@ -1,0 +1,64 @@
+/* --- Documentation Container Styling --- */
+.doc-container {
+    background-color: #D8BFD8;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.06);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #3e2f2f;
+    line-height: 1.6;
+}
+
+/* --- Headings --- */
+.doc-container h1 {
+    background-color: orange;
+    color: #673147 ;
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.doc-container h2 {
+    background-color: cyan;
+    color: blue;
+    font-size: 24px;
+    border-bottom: 2px solid #f4d7d7;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.doc-container h3 {
+    background-color:#faf0e6
+    color: #70193d; /* Deep mauve */
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+/* --- Lists --- */
+.doc-container ul {
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.doc-container ul li {
+    margin-bottom: 8px;
+}
+
+/* --- Inline Code Styling --- */
+.doc-container code {
+    background-color: #f7e3da; /* Peachy background */
+    color: #8b4b3f;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 90%;
+}
+
+/* --- Checklist Icons --- */
+.check-list li::before {
+    content: "✔";
+    color: #e2725b; /* Coral orange */
+    font-weight: bold;
+    margin-right: 10px;
+}
